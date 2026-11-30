@@ -24,9 +24,9 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
-      "skillFolderHash": "ea30ee454ba264543dbe40737973b1a5afb9f0e6",
+      "skillFolderHash": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158",
       "installedAt": "2026-08-06T13:20:41.989Z",
-      "updatedAt": "2026-11-01T14:44:44.541Z"
+      "updatedAt": "2026-11-30T14:44:20.048Z"
     },
     "find-skills": {
       "source": "vercel-labs/skills",
@@ -69,28 +69,28 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/blader/humanizer.git",
       "skillPath": "SKILL.md",
-      "skillFolderHash": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
+      "skillFolderHash": "a32f24407364c74c812b43c15926d638bee1e072",
       "pluginName": "humanizer",
       "installedAt": "2026-08-06T12:11:14.495Z",
-      "updatedAt": "2026-11-01T14:44:36.911Z"
+      "updatedAt": "2026-11-30T14:44:22.018Z"
     },
     "obsidian-cli": {
       "source": "kepano/obsidian-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/kepano/obsidian-skills.git",
-      "skillPath": "skills/obsidian-cli/SKILL.md",
-      "skillFolderHash": "96254a554e480359de7b685571876f2e7f9ba57d",
+      "skillPath": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
+      "skillFolderHash": "7895d744e94b22beeac2174a3fbe0835420f3697",
       "installedAt": "2026-08-06T13:06:00.795Z",
-      "updatedAt": "2026-08-06T13:06:00.795Z"
+      "updatedAt": "2026-11-30T14:44:24.754Z"
     },
     "pdf": {
       "source": "anthropics/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/anthropics/skills.git",
       "skillPath": "skills/pdf/SKILL.md",
-      "skillFolderHash": "4b1916c1b9362c466332fbd36108fab908801268",
+      "skillFolderHash": "ff7f37394819e5fa311324f953e3c0053a12309d",
       "installedAt": "2026-08-06T13:01:15.384Z",
-      "updatedAt": "2026-11-07T21:07:47.338Z"
+      "updatedAt": "2026-11-30T14:44:27.433Z"
     },
     "ponytail": {
       "source": "dietrichgebert/ponytail",
