@@ -12,6 +12,7 @@ Personal to the student who uses this copy of the skill. Delete the `voice/` fol
 - Ordinary words. Medium-length sentences that are a bit loose, not short and even. Avoid neatly balanced pairs like "A stack is X, so Y. A queue is X, so Y." or "worked well, while ... did not"; real writing is less symmetrical. No contractions, idioms, rhetorical questions, or em dashes.
 - Slightly informal constructions are fine ("ignoring our cross-team guidelines", "all because of one message he never sent"). Don't polish them into corporate prose.
 - Examples are specific and real: who did what, what happened, what it cost or saved the team.
+- For non-CS courses, keep work examples non-technical.
 - In-text citations at the end of the sentence that uses the source; one or two per paragraph.
 - Repeats a key word instead of swapping in synonyms.
 - First person where the task allows.

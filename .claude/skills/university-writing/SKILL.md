@@ -47,7 +47,7 @@ More official than forum posts: no greeting, a formal but plain tone, and a clea
 ## Ground rules
 
 - Work through the steps in order. "Stop" means end your message with what you need and wait for the student's reply. Steps 2, 3, and 4 always stop. Steps 0 and 1 stop only when something is unclear or missing; Step 5 flows straight into Step 6. The student wants to learn and decide at each stage, so don't jump ahead to a draft.
-- Everything is stored in the assignment note, in a `## Work` section below the assignment and readings, with subsections `### Summary`, `### Plan`, `### Draft`. If the note is in an Obsidian vault and the `obsidian` CLI is available, read it with `obsidian read` and create `## Work` with `obsidian append`. To replace a subsection later (the CLI can only append), edit the note file with the Edit tool, changing only your own subsection and leaving the assignment and readings untouched. Without the CLI, read and edit the file directly. If no note is given, ask for it.
+- Everything is stored in the assignment note, in a `## Work` section below the assignment and readings, with subsections `### Plan`, `### Draft`. The summary is the exception: it lives in its own note (see Step 2). If the note is in an Obsidian vault and the `obsidian` CLI is available, read it with `obsidian read` and create `## Work` with `obsidian append`. To replace a subsection later (the CLI can only append), edit the note file with the Edit tool, changing only your own subsection and leaving the assignment and readings untouched. Without the CLI, read and edit the file directly. If no note is given, ask for it.
 - Never invent sources, quotes, page numbers, data, or facts about the student's life or work. Cite only what is in the provided materials. If a claim needs a source you don't have, flag it with `[VERIFY: ...]` and say so.
 - Ask questions in batches, not one at a time. Use yes/no questions where they are enough and open questions where the student's own words matter.
 
@@ -81,7 +81,7 @@ First ask whether the student wants a short 5-minute summary or a deeper walkthr
 
 If the depth asked for goes beyond what the readings contain, you may add general background to help understanding, but label it clearly as "background, not from the readings" so it never ends up cited.
 
-Save the summary under `### Summary` (with the APA references at its end), then offer a short Q&A where the student asks about anything unclear. No quizzes. Stop until they say they understand; add anything important from the Q&A to the Summary.
+Save the summary as a separate note next to the assignment note, named `<assignment name prefix> - Summary.md` (for example `Discussion Forum 2 - Summary.md` beside `Discussion Forum 2 - Metaphysics.md`), with frontmatter (course, assignment, type: reading summary, depth), a link back to the assignment note, and the APA references at its end. Do not put it inside the assignment note, and do not add a `### Summary` subsection there. Use another location or format only if the student asks for it. Then offer a short Q&A where the student asks about anything unclear. No quizzes. Stop until they say they understand; add anything important from the Q&A to the Summary.
 
 ## Step 3: Structure and personalised plan
 
@@ -105,6 +105,7 @@ Keep the answers in the student's own words; those words are the raw material fo
 Write the draft from the approved plan and the student's answers, following the profile and sample. Rules:
 
 - Everything in the draft must trace back to the readings, to something the student said, or to a solution the student approved in Step 3. Explaining why something follows from those facts is fine; adding new facts is not (for example, details of what happened at their workplace that they never mentioned). If one is needed, ask, or leave it out.
+- Before showing the draft, check every part of the prompt (each question and each thing it asks for, such as "reality, consciousness, and identity") against the sentence that answers it, and fix any part that is missing or has no link to the rest.
 - Follow the length rule from Step 0. If the draft is short, ask for another point, example, or detail. Don't pad with generic sentences. If the student has nothing more, deliver the shorter draft and say it is short.
 - Count words in the prose: include any greeting, exclude the title, headings, code, program output, and the reference list. Report the number.
 - Add a reference list in the required style, with only provided materials. If a source is missing details, write what is known and mark each missing part with `[VERIFY: ...]`.
