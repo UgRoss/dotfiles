@@ -1,8 +1,41 @@
 [user]
 	name = Rostyslav Ugryniuk
 	email = 5703885+UgRoss@users.noreply.github.com
-[includeIf "gitdir:~/"]
-	path = ~/.gitconfig.local
+
+[alias]
+	st = status
+	co = checkout
+	br = branch
+	lol = log --graph --decorate --pretty=oneline --abbrev-commit
+	lola = log --graph --decorate --pretty=oneline --abbrev-commit --all
+
+[core]
+	excludesfile = ~/.gitignore_global
+[init]
+	defaultBranch = main
+[push]
+	default = current
+	autoSetupRemote = true
+[pull]
+	rebase = true
+[rebase]
+	autoStash = true
+[diff]
+	algorithm = histogram
+[merge]
+	conflictstyle = zdiff3
+[branch]
+	sort = -committerdate
+[commit]
+	verbose = true
+
+# Verify object integrity on every transfer
+[transfer]
+	fsckobjects = true
+[fetch]
+	fsckobjects = true
+[receive]
+	fsckObjects = true
 
 [filter "lfs"]
 	clean = git-lfs clean -- %f
@@ -10,3 +43,6 @@
 	process = git-lfs filter-process
 	required = true
 
+# Machine-local overrides (not tracked). Keep last so it wins.
+[includeIf "gitdir:~/"]
+	path = ~/.gitconfig.local
