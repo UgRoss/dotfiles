@@ -1,0 +1,49 @@
+#!/bin/zsh
+# Sets up a fresh Mac after `yadm clone`. Run with `yadm bootstrap`.
+# Safe to re-run: installers skip when already present, the rest is idempotent.
+
+set -euo pipefail
+
+step() { print -P "\n%F{blue}==>%f %B$1%b" }
+
+# --- Brewfile (Homebrew itself is a README prerequisite: yadm needs it) ---
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+step "Installing Brewfile packages"
+brew bundle --file "$HOME/Brewfile"
+
+# --- Oh My Zsh (keep the .zshrc that yadm manages) ---
+if [[ ! -d "$HOME/.oh-my-zsh" ]]; then
+  step "Installing Oh My Zsh"
+  sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" "" --unattended --keep-zshrc
+fi
+
+# --- macOS defaults ---
+step "Applying macOS defaults"
+"$HOME/.config/macos/set-defaults.sh"
+
+# --- Node (via nvm from the Brewfile) ---
+step "Installing Node LTS"
+export NVM_DIR="$HOME/.nvm"
+mkdir -p "$NVM_DIR"
+source "$(brew --prefix nvm)/nvm.sh"
+nvm install --lts
+
+# --- Claude Code (skills come back with yadm: ~/.agents/skills is tracked) ---
+if ! command -v claude &>/dev/null; then
+  step "Installing Claude Code"
+  curl -fsSL https://claude.ai/install.sh | bash
+fi
+
+# --- Things that can't be scripted ---
+step "Manual steps left"
+cat <<'EOF'
+  [ ] Restore SSH keys from the password manager into ~/.ssh (chmod 600)
+  [ ] gh auth login
+  [ ] Switch dotfiles to SSH: yadm remote set-url origin git@github.com:UgRoss/dotfiles.git
+  [ ] Obsidian: Settings -> General -> Enable Command Line Interface
+  [ ] Input sources: ABC, Ukrainian-PC, Spanish - ISO
+  [ ] Raycast: import settings
+  [ ] Claude Code: run `claude`, sign in, install plugins (see README)
+  [ ] Log out and back in so every macOS default applies
+EOF

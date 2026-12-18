@@ -5,12 +5,21 @@ Personal dotfiles managed with [yadm](https://yadm.io).
 ## Setup
 
 ```sh
-# Install yadm (macOS)
+# Install Homebrew
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+# Install yadm
 brew install yadm
 
-# Clone the dotfiles
-yadm clone git@github.com:UgRoss/dotfiles.git
+# Clone the dotfiles (HTTPS: SSH keys aren't restored yet on a fresh Mac)
+yadm clone https://github.com/UgRoss/dotfiles.git
+
+# Set up the Mac
+yadm bootstrap
 ```
+
+`yadm bootstrap` runs [`~/.config/yadm/bootstrap`](.config/yadm/bootstrap), which is safe to re-run. It installs the Brewfile, Oh My Zsh, Node LTS and Claude Code, applies the macOS preferences from [`~/.config/macos/set-defaults.sh`](.config/macos/set-defaults.sh), and ends with a checklist of the manual steps.
 
 ## Usage
 
@@ -25,23 +34,7 @@ yadm commit -m "update someconfig"
 yadm push
 ```
 
-## Install
-
-```sh
-# Install everything from Brewfile
-brew bundle
-```
-
 ## Dependencies
-
-### Shell
-
-```sh
-# Oh My Zsh
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
-
-brew install zsh-autosuggestions nvm starship gh
-```
 
 ### Obsidian
 
@@ -55,8 +48,10 @@ brew install zsh-autosuggestions nvm starship gh
 
 ### Claude Code
 
+Installed by `yadm bootstrap` with the native installer:
+
 ```sh
-brew install claude
+curl -fsSL https://claude.ai/install.sh | bash
 ```
 
 Install plugins from the Claude Code command palette (`/plugins`):
