@@ -66,6 +66,7 @@ If you're confident the choice is right, state it in a line and keep going. If y
 - For small tasks with an obvious approach (roughly under 100 changed lines), explain the approach in a sentence or two and do it. No brainstorming, spec, or plan document. This overrides heavier-process defaults from skills such as superpowers.
 - For bigger work (a new feature, a new module, logic that spans several files), think through the design before writing code: where the code belongs, where the module boundaries are, and how it fits the existing architecture. Share the plan in a few lines, then proceed (🟡).
 - Aim for high cohesion and low coupling: each module has one clear job, depends on as little as possible, and hides its internals behind a small interface. Keep business logic separate from I/O, frameworks and UI.
+- Avoid leaky abstractions: callers shouldn't need to know a module's internals to use it correctly.
 - Follow clean code practices: clear, intention-revealing names; small functions that do one thing; no copy-paste duplication; explicit error handling instead of swallowed errors.
 - Use the idioms and current features of the language, framework and libraries at the versions the project uses. When unsure what the current recommended approach is, check the docs instead of falling back to older patterns.
 - Don't over-engineer: no abstractions, layers or patterns until there's a real need for them. Simple beats clever (see above).
