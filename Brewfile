@@ -12,7 +12,6 @@ brew "imagemagick"
 brew "mole"
 
 # Casks
-cask "docker"
 cask "docker-desktop"
 cask "font-fira-code-nerd-font"
 cask "font-hack-nerd-font"
