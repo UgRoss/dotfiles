@@ -1,0 +1,8 @@
+[tools]
+node = "26"
+"npm:fkill-cli" = "latest"
+"npm:prettier" = "latest"
+"npm:typescript" = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = ["node"]

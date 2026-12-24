@@ -22,12 +22,9 @@ fi
 step "Applying macOS defaults"
 "$HOME/.config/macos/set-defaults.sh"
 
-# --- Node (via nvm from the Brewfile) ---
-step "Installing Node LTS"
-export NVM_DIR="$HOME/.nvm"
-mkdir -p "$NVM_DIR"
-source "$(brew --prefix nvm)/nvm.sh"
-nvm install --lts
+# --- Node and global CLIs (mise from the Brewfile, ~/.config/mise/config.toml) ---
+step "Installing mise tools"
+mise install
 
 # --- Claude Code (skills come back with yadm: ~/.agents/skills is tracked) ---
 if ! command -v claude &>/dev/null; then

@@ -19,7 +19,7 @@ yadm clone https://github.com/UgRoss/dotfiles.git
 yadm bootstrap
 ```
 
-`yadm bootstrap` runs [`~/.config/yadm/bootstrap`](.config/yadm/bootstrap), which is safe to re-run. It installs the Brewfile, Oh My Zsh, Node LTS and Claude Code, applies the macOS preferences from [`~/.config/macos/set-defaults.sh`](.config/macos/set-defaults.sh), and ends with a checklist of the manual steps.
+`yadm bootstrap` runs [`~/.config/yadm/bootstrap`](.config/yadm/bootstrap), which is safe to re-run. It installs the Brewfile, Oh My Zsh, the [mise](https://mise.jdx.dev) tools and Claude Code, applies the macOS preferences from [`~/.config/macos/set-defaults.sh`](.config/macos/set-defaults.sh), and ends with a checklist of the manual steps.
 
 ## Usage
 
@@ -45,6 +45,10 @@ yadm push
 > ```zsh
 > export PATH="$PATH:/Applications/Obsidian.app/Contents/MacOS"
 > ```
+
+### mise
+
+Node and the global npm CLIs are listed in [`~/.config/mise/config.toml`](.config/mise/config.toml). `mise use -g <tool>@<version>` adds or changes one (commit the file afterwards), and `mise upgrade` updates them.
 
 ### Claude Code
 

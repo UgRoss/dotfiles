@@ -1,7 +1,7 @@
 # Formulas
 brew "git"
 brew "gh"
-brew "nvm"
+brew "mise"
 brew "pnpm"
 brew "starship"
 brew "wget"
