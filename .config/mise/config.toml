@@ -1,8 +1,16 @@
 [tools]
-node = "26"
+node = ["26", "24"]
+"npm:cwebp-bin" = "latest"
+"npm:eslint" = "latest"
 "npm:fkill-cli" = "latest"
+"npm:nodemon" = "latest"
+"npm:openapi-typescript" = "latest"
+pnpm = "latest"
 "npm:prettier" = "latest"
+"npm:skills" = "latest"
 "npm:typescript" = "latest"
+"npm:yalc" = "1.0.0-pre.53"
+"npm:yarn" = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["node"]

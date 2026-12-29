@@ -2,7 +2,6 @@
 brew "git"
 brew "gh"
 brew "mise"
-brew "pnpm"
 brew "starship"
 brew "wget"
 brew "yadm"
