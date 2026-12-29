@@ -79,7 +79,8 @@ if git rev-parse --git-dir > /dev/null 2>&1; then
 fi
 
 
-# Draws 10 segments, solid for the used part and hollow for the rest
+# Draws 10 line segments, colored for the used part and grey for the rest.
+# Box-drawing characters fit exactly one cell, so neighbors do not overlap.
 make_bar() {
   pct="$1"
   color="$2"
@@ -90,9 +91,8 @@ make_bar() {
   bar="$color"
   i=0
   while [ $i -lt $width ]; do
-    if [ $i -lt $filled ]; then bar="${bar}▰"
-    else bar="${bar}▱"
-    fi
+    [ $i -eq $filled ] && bar="${bar}${GREY}"
+    bar="${bar}━"
     i=$(( i + 1 ))
   done
   printf "${bar}${RESET}"
